@@ -7,10 +7,13 @@ It identifies what customers discuss, such as speed, storage, and price, and pre
 ## Dashboard
 
 The interactive dashboard allows users to:
+
 - View popular device groups.
 - Search for aspects and products.
 - Explore sentiment distributions and quarterly trends.
-- Read sample customer reviews.
+- View popular device groups.
+- Search for aspects and products.
+- output will be disaplyed.
 
 ## Technologies
 
